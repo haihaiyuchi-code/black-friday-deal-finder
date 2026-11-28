@@ -1,8 +1,8 @@
 # DealHound
 
-[![Make.fun Bounty](https://make.fun/badge.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![Entry](https://make.fun/badge-entry.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![Submit your entry](https://make.fun/badge-submit.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/haihaiyuchi-code/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/haihaiyuchi-code/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 DealHound is a real Black Friday deal finder. Every deal on it was found and checked by an agent in this session (Nov 28, 2026) from the store it names or from a deals source that names that store — with its price, usual price, the time it was checked, the source, and an honest verdict: a true new low, a strong price, or a routine sale.
 
